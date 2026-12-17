@@ -16,14 +16,14 @@ I'm **Ahmed Geka**, a product and interface designer based in Cairo. Five years 
 
 <table>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 <a href="https://geka-art-portfolio.pages.dev"><img src="assets/portfolio.gif" width="380" alt="Geka Art portfolio, scrolling through the live site"></a>
 <h3>Geka Art Portfolio</h3>
 <p align="right" dir="rtl">أرشيفي: كل المنتجات والبراندات ودراسات الحالة في نظام واحد، يتقري على الموبايل الأول.</p>
 <p>My own archive: every product, brand and case study in one scroll-driven system, with motion on hover and a phone-first layout.</p>
 <p><a href="https://geka-art-portfolio.pages.dev">geka-art-portfolio.pages.dev</a></p>
 </td>
-<td valign="top">
+<td width="50%" valign="top">
 <a href="https://nitrostore.vercel.app"><img src="assets/nitro.jpg" width="380" alt="Nitro Store home page"></a>
 <h3>Nitro Store</h3>
 <p align="right" dir="rtl">متجر بلايستيشن كامل: كتالوج، أوردرات، مخزون، كاشير وفواتير، وحجز صيانة.</p>
@@ -32,14 +32,14 @@ I'm **Ahmed Geka**, a product and interface designer based in Cairo. Five years 
 </td>
 </tr>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 <a href="https://basma-hq.pages.dev"><img src="assets/basma.jpg" width="380" alt="Basma store-management platform"></a>
 <h3>بصمة · Basma</h3>
 <p align="right" dir="rtl">منصة إدارة متاجر: طلبات من كل القنوات، مخزون لكل فرع، كاشير، وتقارير أرباح.</p>
 <p>Store-management platform for Egyptian shops: orders from every channel, stock per branch, cashier, COD shipping and profit reports, with no commission on sales.</p>
 <p><a href="https://basma-hq.pages.dev">basma-hq.pages.dev</a></p>
 </td>
-<td valign="top">
+<td width="50%" valign="top">
 <a href="https://geka-art-tech.pages.dev"><img src="assets/studio.jpg" width="380" alt="Geka Art Technologies site"></a>
 <h3>Geka Art Technologies</h3>
 <p align="right" dir="rtl">موقع الشركة: الخدمات والأسعار والشغل الحقيقي، عربي وإنجليزي.</p>
@@ -48,14 +48,14 @@ I'm **Ahmed Geka**, a product and interface designer based in Cairo. Five years 
 </td>
 </tr>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 <a href="https://dallni.pages.dev"><img src="assets/dallni.jpg" width="380" alt="Dallni, Arabic AI tools directory"></a>
 <h3>دلّني · Dallni</h3>
 <p align="right" dir="rtl">دليل عربي لأدوات الذكاء الاصطناعي: سطر صريح لكل أداة ولينك لموقعها الرسمي.</p>
 <p>An Arabic directory of AI tools: one honest line per tool, a link to the official site, and four mascots that explain what each one is for.</p>
 <p><a href="https://dallni.pages.dev">dallni.pages.dev</a></p>
 </td>
-<td valign="top">
+<td width="50%" valign="top">
 <a href="https://avengers-doomsday-3lf.pages.dev"><img src="assets/doomsday.jpg" width="380" alt="Doomsday fan experience"></a>
 <h3>Doomsday</h3>
 <p align="right" dir="rtl">تجربة فانز غير رسمية لأفنجرز: ملفات الشخصيات، حركة ومشاهد.</p>
@@ -76,14 +76,14 @@ I'm **Ahmed Geka**, a product and interface designer based in Cairo. Five years 
 <table>
 <tr><th align="left">الخدمات · Services</th><th align="left">الأدوات · Tools</th></tr>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 <p>01 &nbsp; UI/UX وتصميم المنتجات — wireframes, design systems, prototypes</p>
 <p>02 &nbsp; مواقع وتطبيقات — web and mobile apps, shipped not just designed</p>
 <p>03 &nbsp; ERP / Odoo functional — accounts, inventory, purchasing, sales, user support</p>
 <p>04 &nbsp; هوية وبراندنج — wordmarks, palettes, Arabic typography and RTL type systems</p>
 <p>05 &nbsp; موشن ومحتوى — reels, page ads and a private montage panel</p>
 </td>
-<td valign="top">
+<td width="50%" valign="top">
 <p>Figma · Adobe XD · Photoshop · Illustrator · Stitch</p>
 <p>Flutter · Dart · React · React Native · JavaScript</p>
 <p>HTML · CSS · Bootstrap · Android Studio</p>
