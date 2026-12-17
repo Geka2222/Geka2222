@@ -79,7 +79,28 @@ I'm **Ahmed Geka**, a product and interface designer based in Cairo. Five years 
 - **Brand & Arabic typography** — هوية وبراندنج وخط عربي: wordmarks, palettes, RTL type systems.
 - **Motion & content** — موشن ومحتوى: reels, page ads, and a private montage panel.
 
-**Tools** — Figma · Adobe XD · Photoshop · Illustrator · Stitch · Flutter · Dart · React · React Native · JavaScript · HTML · CSS · Bootstrap · Android Studio · Odoo · SQL Server
+<table>
+<tr>
+<td align="center" width="14%"><img src="assets/icons/adobephotoshop.png" width="30" height="30"><br><sub>Photoshop</sub></td>
+<td align="center" width="14%"><img src="assets/icons/adobeillustrator.png" width="30" height="30"><br><sub>Illustrator</sub></td>
+<td align="center" width="14%"><img src="assets/icons/figma.png" width="30" height="30"><br><sub>Figma</sub></td>
+<td align="center" width="14%"><img src="assets/icons/adobexd.png" width="30" height="30"><br><sub>Adobe XD</sub></td>
+<td align="center" width="14%"><img src="assets/icons/canva.png" width="30" height="30"><br><sub>Canva</sub></td>
+<td align="center" width="14%"><img src="assets/icons/html5.png" width="30" height="30"><br><sub>HTML5</sub></td>
+<td align="center" width="14%"><img src="assets/icons/css3.png" width="30" height="30"><br><sub>CSS3</sub></td>
+</tr>
+<tr>
+<td align="center" width="14%"><img src="assets/icons/javascript.png" width="30" height="30"><br><sub>JavaScript</sub></td>
+<td align="center" width="14%"><img src="assets/icons/react.png" width="30" height="30"><br><sub>React</sub></td>
+<td align="center" width="14%"><img src="assets/icons/flutter.png" width="30" height="30"><br><sub>Flutter</sub></td>
+<td align="center" width="14%"><img src="assets/icons/dart.png" width="30" height="30"><br><sub>Dart</sub></td>
+<td align="center" width="14%"><img src="assets/icons/github.png" width="30" height="30"><br><sub>GitHub</sub></td>
+<td align="center" width="14%"><img src="assets/icons/cloudflare.png" width="30" height="30"><br><sub>Cloudflare</sub></td>
+<td align="center" width="14%"><img src="assets/icons/odoo.png" width="30" height="30"><br><sub>Odoo</sub></td>
+</tr>
+</table>
+
+**كمان · Also:** SQL Server · Stitch
 
 ## Contact · التواصل
 
