@@ -77,11 +77,11 @@
 
 <table>
 <tr>
-<td align="center"><img src="assets/icons/adobephotoshop.png" width="44" alt="Photoshop"><br><sub>Photoshop</sub></td>
-<td align="center"><img src="assets/icons/adobeillustrator.png" width="44" alt="Illustrator"><br><sub>Illustrator</sub></td>
-<td align="center"><img src="assets/icons/figma.png" width="44" alt="Figma"><br><sub>Figma</sub></td>
-<td align="center"><img src="assets/icons/adobexd.png" width="44" alt="Adobe XD"><br><sub>Adobe XD</sub></td>
-<td align="center"><img src="assets/icons/canva.png" width="44" alt="Canva"><br><sub>Canva</sub></td>
+<td align="center"><img src="assets/icons/adobephotoshop-brand.png" width="44" alt="Photoshop"><br><sub>Photoshop</sub></td>
+<td align="center"><img src="assets/icons/adobeillustrator-brand.png" width="44" alt="Illustrator"><br><sub>Illustrator</sub></td>
+<td align="center"><img src="assets/icons/figma-brand.png" width="44" alt="Figma"><br><sub>Figma</sub></td>
+<td align="center"><img src="assets/icons/adobexd-brand.png" width="44" alt="Adobe XD"><br><sub>Adobe XD</sub></td>
+<td align="center"><img src="assets/icons/canva-brand.png" width="44" alt="Canva"><br><sub>Canva</sub></td>
 </tr>
 </table>
 
@@ -89,11 +89,11 @@
 
 <table>
 <tr>
-<td align="center"><img src="assets/icons/html5.png" width="44" alt="HTML5"><br><sub>HTML5</sub></td>
-<td align="center"><img src="assets/icons/css3.png" width="44" alt="CSS3"><br><sub>CSS3</sub></td>
-<td align="center"><img src="assets/icons/javascript.png" width="44" alt="JavaScript"><br><sub>JavaScript</sub></td>
-<td align="center"><img src="assets/icons/react.png" width="44" alt="React"><br><sub>React</sub></td>
-<td align="center"><img src="assets/icons/cloudflare.png" width="44" alt="Cloudflare Pages"><br><sub>Cloudflare</sub></td>
+<td align="center"><img src="assets/icons/html5-brand.png" width="44" alt="HTML5"><br><sub>HTML5</sub></td>
+<td align="center"><img src="assets/icons/css3-brand.png" width="44" alt="CSS3"><br><sub>CSS3</sub></td>
+<td align="center"><img src="assets/icons/javascript-brand.png" width="44" alt="JavaScript"><br><sub>JavaScript</sub></td>
+<td align="center"><img src="assets/icons/react-brand.png" width="44" alt="React"><br><sub>React</sub></td>
+<td align="center"><img src="assets/icons/cloudflare-brand.png" width="44" alt="Cloudflare Pages"><br><sub>Cloudflare</sub></td>
 </tr>
 </table>
 
@@ -101,10 +101,10 @@
 
 <table>
 <tr>
-<td align="center"><img src="assets/icons/odoo.png" width="44" alt="Odoo"><br><sub>Odoo</sub></td>
-<td align="center"><img src="assets/icons/flutter.png" width="44" alt="Flutter"><br><sub>Flutter</sub></td>
-<td align="center"><img src="assets/icons/dart.png" width="44" alt="Dart"><br><sub>Dart</sub></td>
-<td align="center"><img src="assets/icons/github.png" width="44" alt="GitHub"><br><sub>GitHub</sub></td>
+<td align="center"><img src="assets/icons/odoo-brand.png" width="44" alt="Odoo"><br><sub>Odoo</sub></td>
+<td align="center"><img src="assets/icons/flutter-brand.png" width="44" alt="Flutter"><br><sub>Flutter</sub></td>
+<td align="center"><img src="assets/icons/dart-brand.png" width="44" alt="Dart"><br><sub>Dart</sub></td>
+<td align="center"><img src="assets/icons/github-brand.png" width="44" alt="GitHub"><br><sub>GitHub</sub></td>
 </tr>
 </table>
 
