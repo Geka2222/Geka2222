@@ -14,7 +14,7 @@
 
 <p align="center"><a href="https://dallni.pages.dev"><img src="assets/v4/card-dallni.png" width="400" alt="Dallni — local services directory, Arabic-first with search"></a> <a href="https://avengers-doomsday-3lf.pages.dev"><img src="assets/v4/card-doomsday.png" width="400" alt="Avengers Doomsday — cinematic launch page with motion hero and timeline"></a></p>
 
-<p align="center"><img src="assets/v4/scroll.gif" width="840" alt="Live scroll through the Geka Art Portfolio site"></p>
+<p align="center"><img src="assets/v4/portfolio-scroll.gif" width="840" alt="Live scroll through the Geka Art Portfolio site"></p>
 
 <p align="center"><img src="assets/v4/divider.png" width="840" alt=""></p>
 
