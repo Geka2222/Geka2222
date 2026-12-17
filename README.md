@@ -8,7 +8,7 @@
 
 <h2 align="center">01 · من أنا — About</h2>
 
-<p align="center">
+<p align="center" dir="rtl">
 من ٢٠٢١ وأنا بصمّم وأبني منتجات كاملة: هوية، واجهات، ومواقع بتشتغل فعلًا.<br>
 بشتغل تصميم منتجات وواجهات في <b>Geka Art Technologies</b>، وجانبها دور دوام كامل في أنظمة <b>Odoo</b> مع <b>الوطنية</b> من ٢٠٢٣.<br>
 شغلي كله مبني على حاجة واحدة: إن التصميم يوصّل للسوق، مش يفضل في ملف.
@@ -22,7 +22,7 @@
 
 <h2 align="center">02 · أعمال مختارة — Selected work</h2>
 
-<table width="100%">
+<table align="center" width="100%">
 <tr>
 <td width="50%" valign="top" align="center">
 <a href="https://geka-art-portfolio.pages.dev"><img src="assets/v2/card-portfolio.gif" width="100%" alt="Geka Art Portfolio"></a><br>
@@ -75,7 +75,7 @@
 
 <p align="center"><sub><b>التصميم · Design</b></sub></p>
 
-<table width="100%">
+<table align="center" width="100%">
 <tr>
 <td align="center"><img src="assets/icons/adobephotoshop-brand.png" width="44" alt="Photoshop"><br><sub>Photoshop</sub></td>
 <td align="center"><img src="assets/icons/adobeillustrator-brand.png" width="44" alt="Illustrator"><br><sub>Illustrator</sub></td>
@@ -87,7 +87,7 @@
 
 <p align="center"><sub><b>الويب · Web</b></sub></p>
 
-<table width="100%">
+<table align="center" width="100%">
 <tr>
 <td align="center"><img src="assets/icons/html5-brand.png" width="44" alt="HTML5"><br><sub>HTML5</sub></td>
 <td align="center"><img src="assets/icons/css3-brand.png" width="44" alt="CSS3"><br><sub>CSS3</sub></td>
@@ -99,7 +99,7 @@
 
 <p align="center"><sub><b>أنظمة وأدوات تانية · Systems &amp; more</b></sub></p>
 
-<table width="100%">
+<table align="center" width="100%">
 <tr>
 <td align="center"><img src="assets/icons/odoo-brand.png" width="44" alt="Odoo"><br><sub>Odoo</sub></td>
 <td align="center"><img src="assets/icons/flutter-brand.png" width="44" alt="Flutter"><br><sub>Flutter</sub></td>
@@ -114,7 +114,7 @@
 
 <h2 align="center">04 · أرقام — By the numbers</h2>
 
-<table width="100%">
+<table align="center" width="100%">
 <tr>
 <td width="33%" align="center"><h3>100+</h3><sub>مشروع منشور<br>projects shipped</sub></td>
 <td width="33%" align="center"><h3>5</h3><sub>سنين خبرة<br>years of practice</sub></td>
