@@ -67,38 +67,28 @@ I'm **Ahmed Geka**, a product and interface designer based in Cairo. Five years 
 
 **بناءات حيّة تانية · More live builds**
 
-- [Dallni Motion](https://dallni-motion.pages.dev): نسخة الحركة من دلّني، فصل كامل لكل شخصية · the motion pass of Dallni, one full-screen chapter per mascot.
-- [Geka Code](https://geka-code.pages.dev): عارض كود خاص بكلمة سر · a private, password-gated code viewer.
-- [Geka Montage](https://geka-montage.vercel.app): لوحة مونتاج خاصة بمفتاح · a private, key-gated ad editor for reels and page ads.
+- **[Dallni Motion](https://dallni-motion.pages.dev)** — نسخة الحركة من دلّني: فصل كامل لكل شخصية.
+- **[Geka Code](https://geka-code.pages.dev)** — عارض كود خاص، بكلمة سر.
+- **[Geka Montage](https://geka-montage.vercel.app)** — لوحة مونتاج خاصة، بمفتاح.
 
 ## المهارات والخدمات · Skills & services
 
-<table>
-<tr><th align="left">الخدمات · Services</th><th align="left">الأدوات · Tools</th></tr>
-<tr>
-<td width="50%" valign="top">
-<p>01 &nbsp; UI/UX وتصميم المنتجات — wireframes, design systems, prototypes</p>
-<p>02 &nbsp; مواقع وتطبيقات — web and mobile apps, shipped not just designed</p>
-<p>03 &nbsp; ERP / Odoo functional — accounts, inventory, purchasing, sales, user support</p>
-<p>04 &nbsp; هوية وبراندنج — wordmarks, palettes, Arabic typography and RTL type systems</p>
-<p>05 &nbsp; موشن ومحتوى — reels, page ads and a private montage panel</p>
-</td>
-<td width="50%" valign="top">
-<p>Figma · Adobe XD · Photoshop · Illustrator · Stitch</p>
-<p>Flutter · Dart · React · React Native · JavaScript</p>
-<p>HTML · CSS · Bootstrap · Android Studio</p>
-<p>Odoo · SQL Server</p>
-</td>
-</tr>
-</table>
+- **UI/UX & product design** — تصميم واجهات وتجربة المستخدم: wireframes, design systems, prototypes.
+- **Web & mobile apps** — مواقع وتطبيقات: Flutter, React, React Native, shipped not just designed.
+- **ERP / Odoo functional** — أنظمة ERP وأودو: accounts, inventory, purchasing, sales, user support.
+- **Brand & Arabic typography** — هوية وبراندنج وخط عربي: wordmarks, palettes, RTL type systems.
+- **Motion & content** — موشن ومحتوى: reels, page ads, and a private montage panel.
+
+**Tools** — Figma · Adobe XD · Photoshop · Illustrator · Stitch · Flutter · Dart · React · React Native · JavaScript · HTML · CSS · Bootstrap · Android Studio · Odoo · SQL Server
 
 ## التواصل · Contact
 
-- **البورتفوليو · Portfolio:** [geka-art-portfolio.pages.dev](https://geka-art-portfolio.pages.dev)
-- **الإيميل · Email:** [gekaa6404@gmail.com](mailto:gekaa6404@gmail.com)
-- **واتساب · WhatsApp:** [+20 102 458 6487](https://wa.me/201024586487)
-- **LinkedIn:** [ahmed-mohammed-othman](https://www.linkedin.com/in/ahmed-mohammed-othman/)
-- **Behance:** [ahmadilgeka](https://www.behance.net/ahmadilgeka)
-- **TikTok:** [@gekaa22](https://www.tiktok.com/@gekaa22)
+- **Portfolio** — [geka-art-portfolio.pages.dev](https://geka-art-portfolio.pages.dev)
+- **Email** — [gekaa6404@gmail.com](mailto:gekaa6404@gmail.com)
+- **WhatsApp** — [+20 102 458 6487](https://wa.me/201024586487)
+- **LinkedIn** — [ahmed-mohammed-othman](https://www.linkedin.com/in/ahmed-mohammed-othman/)
+- **Behance** — [ahmadilgeka](https://www.behance.net/ahmadilgeka)
+- **TikTok** — [@gekaa22](https://www.tiktok.com/@gekaa22)
 
-<sub>كود المشاريع الأصلية خاص · Product source stays private; what's public here is the showcase build.</sub>
+<p align="right" dir="rtl"><sub>كود المشاريع الأصلية خاص — اللي هنا للعرض بس.</sub></p>
+<p><sub>Product source stays private; what's public here is the showcase build.</sub></p>
