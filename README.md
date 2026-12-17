@@ -25,13 +25,13 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://geka-art-portfolio.pages.dev"><img src="assets/card-portfolio.gif" width="420" alt="Geka Art Portfolio"></a><br>
+<a href="https://geka-art-portfolio.pages.dev"><img src="assets/card-portfolio.gif" width="100%" alt="Geka Art Portfolio"></a><br>
 <b>Geka Art Portfolio</b><br>
 <sub>أرشيفي الشخصي: كل المنتجات والبراندات ودراسات الحالة في نظام واحد.</sub><br>
 <a href="https://geka-art-portfolio.pages.dev">geka-art-portfolio.pages.dev</a>
 </td>
 <td width="50%" valign="top" align="center">
-<a href="https://nitrostore.vercel.app"><img src="assets/card-nitro.jpg" width="420" alt="Nitro Store"></a><br>
+<a href="https://nitrostore.vercel.app"><img src="assets/card-nitro.jpg" width="100%" alt="Nitro Store"></a><br>
 <b>Nitro Store</b><br>
 <sub>ستور بلايستيشن كامل: كتالوج، أوردرات، مخزون، فواتير وحجوزات.</sub><br>
 <a href="https://nitrostore.vercel.app">nitrostore.vercel.app</a>
@@ -39,13 +39,13 @@
 </tr>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://basma-hq.pages.dev"><img src="assets/card-basma.jpg" width="420" alt="Basma"></a><br>
+<a href="https://basma-hq.pages.dev"><img src="assets/card-basma.jpg" width="100%" alt="Basma"></a><br>
 <b>Basma · بسمة</b><br>
 <sub>منصة إدارة متاجر: طلبات من كل القنوات، مخزون لكل فرع، كاشير.</sub><br>
 <a href="https://basma-hq.pages.dev">basma-hq.pages.dev</a>
 </td>
 <td width="50%" valign="top" align="center">
-<a href="https://geka-art-tech.pages.dev"><img src="assets/card-studio.jpg" width="420" alt="Geka Art Technologies"></a><br>
+<a href="https://geka-art-tech.pages.dev"><img src="assets/card-studio.jpg" width="100%" alt="Geka Art Technologies"></a><br>
 <b>Geka Art Technologies</b><br>
 <sub>موقع الاستوديو: الخدمات والأسعار والشغل الحقيقي، عربي وإنجليزي.</sub><br>
 <a href="https://geka-art-tech.pages.dev">geka-art-tech.pages.dev</a>
@@ -53,13 +53,13 @@
 </tr>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://dallni.pages.dev"><img src="assets/card-dallni.jpg" width="420" alt="Dallni"></a><br>
+<a href="https://dallni.pages.dev"><img src="assets/card-dallni.jpg" width="100%" alt="Dallni"></a><br>
 <b>Dallni · دلّني</b><br>
 <sub>دليل خدمات محلي بواجهة عربية أول، بحث وفلترة وتقييمات.</sub><br>
 <a href="https://dallni.pages.dev">dallni.pages.dev</a>
 </td>
 <td width="50%" valign="top" align="center">
-<a href="https://avengers-doomsday-3lf.pages.dev"><img src="assets/card-doomsday.jpg" width="420" alt="Avengers Doomsday"></a><br>
+<a href="https://avengers-doomsday-3lf.pages.dev"><img src="assets/card-doomsday.jpg" width="100%" alt="Avengers Doomsday"></a><br>
 <b>Avengers · Doomsday</b><br>
 <sub>صفحة إطلاق سينمائية: هيرو متحرك، خط زمني، وتجربة على الموبايل الأول.</sub><br>
 <a href="https://avengers-doomsday-3lf.pages.dev">avengers-doomsday-3lf.pages.dev</a>
