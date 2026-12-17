@@ -79,6 +79,8 @@ I'm **Ahmed Geka**, a product and interface designer based in Cairo. Five years 
 - **Brand & Arabic typography** — هوية وبراندنج وخط عربي: wordmarks, palettes, RTL type systems.
 - **Motion & content** — موشن ومحتوى: reels, page ads, and a private montage panel.
 
+**Tools**
+
 <table>
 <tr>
 <td align="center" width="14%"><img src="assets/icons/adobephotoshop.png" width="30" height="30"><br><sub>Photoshop</sub></td>
@@ -100,7 +102,7 @@ I'm **Ahmed Geka**, a product and interface designer based in Cairo. Five years 
 </tr>
 </table>
 
-**كمان · Also:** SQL Server · Stitch
+**Also:** SQL Server · Stitch
 
 ## Contact · التواصل
 
