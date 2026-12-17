@@ -12,7 +12,7 @@ I'm **Ahmed Geka**, a product and interface designer based in Cairo. Five years 
 
 `100+ projects since 2021` · `5+ years freelance` · `Odoo / ERP functional since 2023` · `Cairo, Egypt`
 
-## أعمال مختارة · Selected work
+## Selected work · أعمال مختارة
 
 <table>
 <tr>
@@ -65,13 +65,13 @@ I'm **Ahmed Geka**, a product and interface designer based in Cairo. Five years 
 </tr>
 </table>
 
-**بناءات حيّة تانية · More live builds**
+**More live builds · بناءات حيّة تانية**
 
 - **[Dallni Motion](https://dallni-motion.pages.dev)** — نسخة الحركة من دلّني: فصل كامل لكل شخصية.
 - **[Geka Code](https://geka-code.pages.dev)** — عارض كود خاص، بكلمة سر.
 - **[Geka Montage](https://geka-montage.vercel.app)** — لوحة مونتاج خاصة، بمفتاح.
 
-## المهارات والخدمات · Skills & services
+## Skills & services · المهارات والخدمات
 
 - **UI/UX & product design** — تصميم واجهات وتجربة المستخدم: wireframes, design systems, prototypes.
 - **Web & mobile apps** — مواقع وتطبيقات: Flutter, React, React Native, shipped not just designed.
@@ -81,7 +81,7 @@ I'm **Ahmed Geka**, a product and interface designer based in Cairo. Five years 
 
 **Tools** — Figma · Adobe XD · Photoshop · Illustrator · Stitch · Flutter · Dart · React · React Native · JavaScript · HTML · CSS · Bootstrap · Android Studio · Odoo · SQL Server
 
-## التواصل · Contact
+## Contact · التواصل
 
 - **Portfolio** — [geka-art-portfolio.pages.dev](https://geka-art-portfolio.pages.dev)
 - **Email** — [gekaa6404@gmail.com](mailto:gekaa6404@gmail.com)
